@@ -1,0 +1,12 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office and Power BI temporary / lock files
+~$*
+*.tmp
+
+# Power BI Project (.pbip) local files, if the report is saved in that format
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
